@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashtavinayak Traders</title>
+    <link rel="stylesheet" href="\Ashtavinayak_Traders\project2.css">
+    
+
+    <script src="https://kit.fontawesome.com/28303be088.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <!-- <form class="container" onsubmit="">
+
+        <h1 class="login-title">Login</h1>
+
+        <section class="input-box">
+            <i class="fas fa-user login-icon"></i>
+            <input type="text" name="username" id="username" required placeholder="Username">
+        </section>
+
+        <section class="input-box">
+            <i class="fas fa-lock login-icon"></i>
+            <input type="password" name="password" id="password" required placeholder="Password">
+            <i class="fa-regular fa-eye eye-icon" onclick=""></i>
+        </section>
+
+        <button type="submit" class="login-button">
+            Login
+        </button>
+
+        <div class="dont-have-an-account">
+            <p>
+                Don't have an account?
+                <span onclick="" class="reg">Register</span>
+            </p>
+        </div>
+
+    </form> -->
+
+    <div class="container">
+    
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>Ashtavinayak Traders</h2>
+            </div>
+            <ul class="sidebar-menu">
+    
+                <!-- HERE ALL THE href="" ARE TAKEN OUT BECAUSE OF IT OPENS NEW TAB AFTER CLICKING ON IT -->
+                <li><a onclick="changeContent('home')">Home</a></li>
+                <li><a onclick="changeContent('sales')">Sales</a></li>
+                <li><a onclick="changeContent('bills'), loadBillsTable()">Bills</a></li>
+                <li><a onclick="changeContent('customer')">Customer</a></li>
+                <li><a onclick="changeContent('salary')">Salary</a></li>
+                <li><a onclick="changeContent('reports')">Reports</a></li>
+            </ul>
+            <div class="log-out-container">
+                <p class="log-out" onclick="logout()">Log out</p>
+            </div>
+        </div>
+    
+        <!-- Main All Content -->
+        <div class="main-content">
+            <!-- Home Content -->
+            <div id="home" class="content-section">
+                <div class="dashboard-container">
+                    <header class="dashboard-header">
+                        <h1>Dashboard</h1>
+                    </header>
+    
+                    <!-- Metrics Section -->
+                    <div class="metrics-container">
+                        <div class="metric-card">
+                            <h2>Customer</h2>
+                            <p id="customer-count">0</p>
+                        </div>
+                        <div class="metric-card">
+                            <h2>Labor</h2>
+                            <p id="labor-count">0</p>
+                        </div>
+                        <!-- <div class="metric-card">
+                                <h2>Admin</h2>
+                                <p>0</p>
+                            </div> -->
+    
+                    </div>
+                    <div class="metrics-container">
+                        <div class="metric-card">
+                            <h2>Dues</h2>
+                            <p>0</p>
+                        </div>
+                        <div class="metric-card">
+                            <h2>Payable</h2>
+                            <p>0</p>
+                        </div>
+                        <div class="metric-card">
+                            <h2>Expense</h2>
+                            <p>0</p>
+                        </div>
+                    </div>
+    
+                    <!-- Options Section -->
+                    <div class="options-container">
+                        <button class="button-home" onclick="changeContent('customer')">View Customers</button>
+                        <button class="button-home" onclick="changeContent('salary')">View Labour</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+         
+
+</body>
+
+</html>
