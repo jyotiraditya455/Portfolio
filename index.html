@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://kit.fontawesome.com/28303be088.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+        crossorigin="anonymous"></script>
+    
+    <title>JJ's Portfolio</title>
+    <link rel="icon" href="Pics\web_logo.jpg" type="image/png">
+    <style>
+        @import url('styles.css');
+    </style>
+    
+
+</head>
+<body>
+
+        
+        <nav class="navbar navbar-expand-lg navbar-dark navbag fixed-top">
+            <a class="navbar-brand" href="#">JJ.</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ml-auto">
+                    <a class="nav-link nav-link-active" href="#home">
+                        Home
+                        <span class="sr-only">(current)</span>
+                    </a>
+                    <a class="nav-link nav-link-active" href="#about-me">About me</a>
+                    <a class="nav-link nav-link-active" href="#skills">Skills</a>
+                    <a class="nav-link nav-link-active" href="#projects">Projects</a>
+                    <a class="nav-link nav-link-active" href="#services">Services</a>
+                    <a class="nav-link nav-link-active" href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+        
+
+
+        <div class="body-container pt-5 pb-5 pr-3 pr-md-0 d-flex flex-column justify-content-center" id="home">
+            <div class="container">
+                <div class="row">
+        
+                    <div class="col-12 col-md-5 order-1 order-md-2 p-0 d-md-none d-block">
+                        <img src="Pics\front_pafe_logo.jpg" alt="Jyotiraditya"
+                            class="w-100" />
+                    </div>
+                    <div class="col-12 col-md-5 order-1 order-md-2 p-0 d-md-block d-none position-relative overflow-hidden">
+                        <img src="Pics/front_pafe_logo.jpg" alt="Jyotiraditya" class="w-100 d-block" />
+                        <canvas id="red-sparks-canvas"></canvas>
+                    </div>
+
+                    <div class="col-12 col-md-7 mt-4 pl-4 pl-md-0 pt-4 pt-md-5 mt-sm-3 mt-md-0 order-2 order-md-1">
+                        <h1 class="main-heading-name">Hey, I am <span>Jyotiraditya</span></h1>
+                        <p class="home-intro">I am a Full Stack Developer</p>
+                        <div class="social-links" aria-label="Social profiles">
+                            
+                            <a class="social-link" href="https://www.linkedin.com/in/jyotiraditya-jadhav?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" class="bi bi-linkedin"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                                </svg>
+                            </a>
+                            <a class="social-link" href="https://github.com/jyotiraditya455" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" class="bi bi-github"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                                </svg>
+                            </a>
+
+                            <a class="social-link" href="https://www.hackerrank.com/profile/jyotiraditya455" target="_blank" rel="noopener noreferrer" aria-label="HackerRank">
+                                <!-- <i class="fa-brands fa-hackerrank text-white"></i> -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 32 32">
+                                    <path fill="white"
+                                        d="M16 0c1.714 0 13 6.516 13.854 8c.859 1.484.859 14.516 0 16S17.713 32 16 32c-1.714 0-13-6.516-13.859-8c-.854-1.484-.854-14.516 0-16C3 6.516 14.287 0 16 0m3.063 9.068a.344.344 0 0 0-.349.344v5.167h-5.427v-5.37h.932a.34.34 0 0 0 .339-.344a.35.35 0 0 0-.161-.292l-2.099-2.01a.39.39 0 0 0-.302-.146a.35.35 0 0 0-.276.141L9.48 8.574a.343.343 0 0 0 .183.636h.938l.01 13.38c0 .193.146.344.339.344h1.99a.343.343 0 0 0 .344-.344v-5.339h5.432v5.536h-.932a.343.343 0 0 0-.183.636l2.104 2.016c.057.083.188.146.302.146s.208-.063.276-.146l2.24-2.016a.34.34 0 0 0 .161-.292a.347.347 0 0 0-.344-.344h-.938l-.01-13.375a.34.34 0 0 0-.339-.349h-1.99z" />
+                                </svg>
+                            </a>
+
+                            <a class="social-link" href="https://x.com/Jyotiraditya455" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" class="bi bi-twitter-x"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                            </a>
+                        </div>
+                        <a class="resume-button mt-2" href="Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+                    </div>
+        
+                </div>
+            </div>
+        </div>
+
+
+        
+        <div class="about-me-bg-container pt-5 pb-5" id="about-me">
+            <div class="container mt-4 mt-md-5 mb-5">
+                <div class="row">
+                    <div class="col-12 col-md-5 order-md-1 d-md-block d-none desktop-image">
+                        
+                        <img src="Pics\self_pic_black2.jpg" alt="Jyotiraditya"
+                            class="w-100 about-image " />
+                            
+                    </div>
+        
+                    <div class="col-12 col-md-7 order-md-2">
+                        <h3 class="section-name-heading">Facts</h3>
+                        <h1 class="about-me-heading mb-4">About me</h1>
+
+                        <img src="Pics\self_pic_black2.jpg"
+                            class="w-100 d-md-none about-image" />
+
+                        <p class="about-me-paragraph mt-4">
+                            I am a passionate Computer Engineering student at TKIET and aspiring developer with a strong interest in emerging technologies, programming, and web development. I enjoy learning new skills, exploring innovative ideas, and building projects that solve real-world
+                            problems. I am always eager to improve my technical knowledge and grow as a developer.
+                            <br /><br />
+                            <span class="about-me-paragraph-slogan">"Passionate About Learning, Developing, and Growing Through Technology."</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="skills-bg-container mt-4 mt-md-1 pt-5 pb-5" id="skills">
+            <div class="container mt-4 mt-md-5">
+                <div class="row">
+                    <div class="col-12">
+                        <h3 class="section-name-heading mb-4">My Skillset</h3>
+                    </div>
+        
+                    <!-- HTML -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Semantic markup and accessible web page structure">
+                            <img src="Pics/skills_html.png" alt="HTML" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name">HTML</h2>
+                        </div>
+                    </div>
+        
+                    <!-- CSS -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Responsive layouts, Flexbox, Grid, and modern styling">
+                            <img src="Pics/skills_css.png" alt="CSS" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name">CSS</h2>
+                        </div>
+                    </div>
+        
+                    <!-- Bootstrap -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Rapid mobile-first UI development and grid systems">
+                            <img src="Pics/skills_bootstrap.png" alt="Bootstrap" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name">Bootstrap</h2>
+                        </div>
+                    </div>
+        
+                    <!-- JavaScript -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Interactive web applications, DOM manipulation, and ES6+">
+                            <img src="Pics/skills_JavaScript.png" alt="JavaScript" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name">JavaScript</h2>
+                        </div>
+                    </div>
+        
+                    <!-- Python -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Backend scripting, automation, and object-oriented programming">
+                            <img src="Pics/skills_python.png" alt="Python" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name">Python</h2>
+                        </div>
+                    </div>
+        
+                    <!-- Node.js -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Server-side JavaScript, REST APIs, and Express">
+                            <img src="Pics/skills_nodejs.png" alt="Node.js" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name">Node.js</h2>
+                        </div>
+                    </div>
+        
+                    <!-- SQL -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Relational database design, complex queries, and joins">
+                            <img src="Pics/skills_sql.png" alt="SQL" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name">SQL</h2>
+                        </div>
+                    </div>
+        
+                    <!-- Problem Solving -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="skill-card text-center w-100 h-100 d-flex flex-column justify-content-between align-items-center shadow"
+                            data-toggle="tooltip" data-bs-toggle="tooltip" data-placement="top"
+                            title="Data structures, algorithms, and debugging complex logic">
+                            <img src="Pics/skills_problem_solving.png" alt="Problem Solving" class="skill-card-image my-auto" />
+                            <h2 class="skill-card-name-big">Problem Solving</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <section class="projects-bg-container" id="projects">
+            <div class="pl-md-5">
+                <h3 class="section-heading mt-4 ml-md-5 pl-md-5">Portfolio</h3>
+                <h1 class="section-name-heading ml-md-5 pl-md-5">Projects I have done</h1>
+            </div>
+            
+            <div class="projects-grid mt-4">
+
+                <!-- Project Card 1 -->
+                <article class="project-card">
+                    <img src="\Pics\project-1.png" alt="Preview of Project One" class="project-image" />
+                    <div class="project-content">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-description">
+                            A responsive personal portfolio website built with modern web technologies.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#home" target="_blank" rel="noopener noreferrer" class="project-btn">
+                                Live Demo
+                            </a>
+                            <a href="https://github.com/jyotiraditya455/Demo_Portfolio" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-secondary">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" fill="white" class="bi bi-github" viewBox="0 0 16 18">
+                                    <path
+                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="project-card">
+                    <img src="Pics/project-2.png" alt="Preview of Ashtavinayak Traders Dashboard" class="project-image" />
+                    <div class="project-content">
+                        <h3 class="project-title">Ashtavinayak Traders Dashboard</h3>
+                        <p class="project-description">
+                            A sponsored web application for managing inventory, sales, and customer data for Ashtavinayak Traders.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">Express</span>
+                            <span class="project-tag">SQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="Ashtavinayak_Traders/project2.html" target="_blank" rel="noopener noreferrer" class="project-btn">
+                                Live Demo
+                            </a>
+                            <a href="https://github.com/jyotiraditya455/Ashtavinayak-Traders-Dashboard" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-secondary">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" fill="white" class="bi bi-github"
+                                    viewBox="0 0 16 18">
+                                    <path
+                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                        <p class="project-note">
+                            <strong>Note:</strong> This is a static frontend preview (backend features are disabled in demo).
+                        </p>
+                    </div>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <div class="services-bg-container mt-5 pt-5 mt-md-5 pb-5" id="services">
+            <div class="container mt-4 mt-md-5">
+                <div class="row">
+                    <!-- Section Heading -->
+                    <div class="col-12 mb-4">
+                        <h3 class="section-heading">Services</h3>
+                        <h1 class="services-heading">What I Do</h1>
+                    </div>
+        
+                    <!-- Service 1: Frontend Web Development -->
+                    <div class="col-12 col-md-4 mb-4">
+                        <div class="service-card h-100 p-4 shadow">
+                            <div class="service-icon-box mb-3">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4 class="service-title mb-3">Responsive Web Design</h4>
+                            <p class="service-description mb-0">
+                                Building fast, mobile-first, and visually engaging websites using HTML, CSS, Bootstrap, and
+                                modern JavaScript.
+                            </p>
+                        </div>
+                    </div>
+        
+                    <!-- Service 2: Full-Stack & Backend APIs -->
+                    <div class="col-12 col-md-4 mb-4">
+                        <div class="service-card h-100 p-4 shadow">
+                            <div class="service-icon-box mb-3">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <h4 class="service-title mb-3">Backend & API Development</h4>
+                            <p class="service-description mb-0">
+                                Developing secure, scalable server-side applications and RESTful APIs powered by Node.js,
+                                Express, and Python.
+                            </p>
+                        </div>
+                    </div>
+        
+                    <!-- Service 3: Database & Custom Dashboards -->
+                    <div class="col-12 col-md-4 mb-4">
+                        <div class="service-card h-100 p-4 shadow">
+                            <div class="service-icon-box mb-3">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4 class="service-title mb-3">Database & Business Dashboards</h4>
+                            <p class="service-description mb-0">
+                                Designing structured SQL databases and custom management panels for tracking inventory, sales,
+                                and analytics.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- Softwares & Tools Section -->
+                <div class="row mt-2 pt-3" id="softwares">
+                    <div class="col-12 mb-4">
+                        <h3 class="section-heading">Tools & Softwares I Use</h3>
+                    </div>
+        
+                    <!-- Software 1: VS Code -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="service-card h-100 p-4 shadow text-center">
+                            <div class="service-icon-box mx-auto mb-3">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h5 class="service-title mb-2">VS Code</h5>
+                            <p class="service-description mb-0">Code Editor & Debugging</p>
+                        </div>
+                    </div>
+        
+                    <!-- Software 2: Git & GitHub -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="service-card h-100 p-4 shadow text-center">
+                            <div class="service-icon-box mx-auto mb-3">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <h5 class="service-title mb-2">Git & GitHub</h5>
+                            <p class="service-description mb-0">Version Control & Hosting</p>
+                        </div>
+                    </div>
+        
+                    <!-- Software 3: MySQL Workbench -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="service-card h-100 p-4 shadow text-center">
+                            <div class="service-icon-box mx-auto mb-3">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h5 class="service-title mb-2">MySQL Workbench</h5>
+                            <p class="service-description mb-0">Database Design & Queries</p>
+                        </div>
+                    </div>
+        
+                    <!-- Software 4: Android Studio -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="service-card h-100 p-4 shadow text-center">
+                            <div class="service-icon-box mx-auto mb-3">
+                                <i class="fab fa-android"></i>
+                            </div>
+                            <h5 class="service-title mb-2">Android Studio</h5>
+                            <p class="service-description mb-0">Mobile App Development</p>
+                        </div>
+                    </div>
+                </div>
+        
+            </div>
+        </div>
+
+
+        
+        <div class="contact-bg-container pt-5 mt-5 pb-5" id="contact">
+            <div class="container mt-4 mt-md-5">
+                <div class="row align-items-center">
+                 
+                    <!-- Left Column: Your Description & Info -->
+                    <div class="col-12 col-md-6 mb-4 mb-md-0">
+                        
+                        <h1 class="contact-heading mb-5">Get In Touch</h1>
+                     
+
+                        <div class="contact-info-box pr-md-4 pe-md-4">
+                            <h4 class="contact-sub-heading mb-3">Let's build something great together!</h4>
+                            <p class="contact-description mb-4">
+                                I'm Jyotiraditya, a passionate full-stack developer who loves learning, creating, and solving
+                                real-world problems through technology. Whether you have a project idea, a freelance
+                                opportunity, or just want to connect, feel free to drop a message.
+                            </p>
+
+                            <!-- Mobile Number -->
+                            <div class="contact-detail-item d-flex align-items-center mb-3">
+                                <div class="contact-icon-circle mr-3 me-3">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <span class="contact-label d-block">Phone</span>
+                                    <a href="tel:+917276872455" class="contact-value">+91 7276872455</a>
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="contact-detail-item d-flex align-items-center mb-3">
+                                <div class="contact-icon-circle mr-3 me-3">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <span class="contact-label d-block">Email</span>
+                                    <a href="mailto:jadhavjyotiraditya455@gmail.com" class="contact-value">jadhavjyotiraditya455@gmail.com</a>
+                                </div>
+                            </div>
+                        
+                            
+                            <!-- LinkedIn -->
+                            <div class="contact-detail-item d-flex align-items-center mb-3">
+                                <div class="contact-icon-circle mr-3 me-3">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </div>
+                                <div>
+                                    <span class="contact-label d-block">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/jyotiraditya-jadhav?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+                                        class="contact-value">https://linkedin.com/in/jyotiraditya-jadhav</a>
+                                </div>
+                            </div>
+                        
+                            <!-- Location -->
+                            <div class="contact-detail-item d-flex align-items-center">
+                                <div class="contact-icon-circle mr-3 me-3">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <span class="contact-label d-block">Location</span>
+                                    <span class="contact-value">Kolhapur, Maharashtra, 416229</span>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    
+                    <!-- Right Column: Contact Form -->
+                    <div class="col-12 col-md-6">
+                        <div class="contact-form-card p-4 p-md-5 shadow">
+                            <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                                <div class="form-group mb-3">
+                                    <label for="responder-name" class="contact-form-label">Your Name</label>
+                                    <input type="text" class="form-control contact-input" id="responder-name" name="name"
+                                        placeholder="Enter your name" required />
+                                </div>
+        
+                                <div class="form-group mb-3">
+                                    <label for="responder-email" class="contact-form-label">Your Email</label>
+                                    <input type="email" class="form-control contact-input" id="responder-email" name="email"
+                                        placeholder="Enter your email" required />
+                                </div>
+        
+                                <div class="form-group mb-4">
+                                    <label for="responder-message" class="contact-form-label">Message</label>
+                                    <textarea class="form-control contact-input" id="responder-message" name="message" rows="4"
+                                        placeholder="Write your message here..." required></textarea>
+                                </div>
+        
+                                <button type="submit" class="btn contact-submit-btn w-100">
+                                    Send Message <i class="fas fa-paper-plane ml-2 ms-2"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+        </div>
+
+
+        <footer class="portfolio-footer py-3">
+            <div class="container">
+                <div class="row align-items-center text-center text-md-left text-md-start">
+        
+                    <!-- Left: Brand & Copyright -->
+                    <div class="col-12 col-md-6 mb-3 mb-md-0">
+                        <h5 class="footer-brand mb-1">Jyotiraditya Jadhav</h5>
+                        <p class="footer-copyright mb-0">
+                            &copy; 2026 Jyotiraditya. All rights reserved.
+                        </p>
+                    </div>
+        
+                    <!-- Right: Social Icons (GitHub, LinkedIn, HackerRank) -->
+                    <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end align-items-center">
+                        <!-- GitHub -->
+                        <a href="https://github.com/jyotiraditya455" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-link mr-3 me-3" aria-label="GitHub">
+                            <svg xmlns="http://w3.org" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                                <path
+                                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                            </svg>
+                        </a>
+        
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/jyotiraditya-jadhav?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-link mr-3 me-3" aria-label="LinkedIn">
+                            <svg xmlns="http://w3.org" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                                <path
+                                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                            </svg>
+                        </a>
+        
+                        <!-- HackerRank -->
+                        <a href="https://www.hackerrank.com/profile/jyotiraditya455" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-link mr-3 me-3" aria-label="HackerRank">
+                            <svg xmlns="http://w3.org" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0c1.285 0 9.75 4.886 10.392 6 .645 1.115.645 10.885 0 12S13.287 24 12 24s-9.75-4.885-10.395-6c-.641-1.115-.641-10.885 0-12C2.25 4.886 10.715 0 12 0zm2.295 6.799c-.141 0-.258.115-.258.258v3.875H9.963V6.908h.701c.141 0 .254-.115.254-.258 0-.094-.049-.176-.123-.221L9.223 4.92c-.049-.063-.141-.109-.226-.109-.084 0-.16.045-.207.107L7.11 6.43c-.072.045-.12.126-.12.218 0 .143.113.258.255.258h.704v10.074c0 .145.115.26.256.26h1.501c.143 0 .256-.115.256-.26v-4.035h4.074v4.183h-.699c-.143 0-.256.115-.256.258 0 .092.048.174.119.219l1.574 1.51c.047.061.141.109.225.109.086 0 .16-.045.209-.107l1.68-1.512c.072-.045.121-.126.121-.219 0-.143-.115-.258-.258-.258h-.703V7.057c0-.143-.115-.258-.256-.258h-1.498z" />
+                            </svg>
+                        </a>
+
+                        <a href="https://x.com/Jyotiraditya455"target="_blank" rel="noopener noreferrer"
+                            class="footer-social-link mr-3 me-3" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" class="bi bi-twitter-x"
+                                viewBox="0 0 16 16">
+                                <path
+                                    d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                            </svg>
+                        </a>
+        
+                        <!-- Back to Top Button -->
+                        <a href="#home" class="footer-top-btn" aria-label="Back to top" title="Back to top">
+                            <i class="fas fa-arrow-up"></i>
+                        </a>
+                    </div>
+        
+                </div>
+            </div>
+        </footer>
+
+
+<script>
+    const scriptURL = "https://script.google.com/macros/s/AKfycbxAYriGiPSN_ZIVQ0MNunW8TPfkkDXEd0RMlYpeDliORY5CHylvT08NVS8XX7Po970qqg/exec";
+
+    async function handleContactSubmit(event) {
+        event.preventDefault();
+        const form = event.target;
+        const submitBtn = form.querySelector(".contact-submit-btn");
+        const originalBtnText = submitBtn.innerHTML;
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending... <i class="fas fa-spinner fa-spin ml-2 ms-2"></i>';
+
+        try {
+            const response = await fetch(scriptURL, {
+                method: "POST",
+                body: new FormData(form)
+            });
+
+            if (response.ok) {
+                alert("Thank you! Your message has been saved.");
+                form.reset();
+            } else {
+                alert("Something went wrong. Please try again.");
+            }
+        } catch (error) {
+            alert("Error submitting form. Please check your internet connection.");
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnText;
+        }
+    }
+</script>
+
+<script>
+    const canvas = document.getElementById("red-sparks-canvas");
+    const ctx = canvas.getContext("2d");
+
+    function resizeCanvas() {
+        canvas.width = canvas.offsetWidth;
+        canvas.height = canvas.offsetHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    const sparks = Array.from({ length: 35 }, () => createSpark(true));
+
+    function createSpark(randomY = false) {
+        return {
+            x: Math.random() * canvas.width,
+            y: randomY ? Math.random() * canvas.height : canvas.height + 10,
+            size: Math.random() * 3 + 1.5,
+            speedY: Math.random() * 1.2 + 0.4,
+            speedX: (Math.random() - 0.5) * 0.8,
+            opacity: Math.random() * 0.8 + 0.2,
+            fade: Math.random() * 0.005 + 0.002
+        };
+    }
+
+    function animateSparks() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        sparks.forEach((spark, index) => {
+            spark.y -= spark.speedY;
+            spark.x += spark.speedX + Math.sin(spark.y * 0.03) * 0.3;
+            spark.opacity -= spark.fade;
+
+            if (spark.y < -10 || spark.opacity <= 0) {
+                sparks[index] = createSpark(false);
+            }
+
+            ctx.beginPath();
+            ctx.arc(spark.x, spark.y, spark.size, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(255, 45, 30, ${spark.opacity})`;
+            ctx.shadowBlur = 10;
+            ctx.shadowColor = "#ff1e00";
+            ctx.fill();
+        });
+
+        requestAnimationFrame(animateSparks);
+    }
+
+    animateSparks();
+</script>
+<script>
+    $(function () {
+        $('[data-toggle="tooltip"]').tooltip();
+    });
+</script>
+</body>
+
+</html>
