@@ -118,13 +118,39 @@ body {
     font-size: 48px;
 }
 
+/* Starting state before scrolling into view */
 .about-image {
-    transition: all 0.3s ease-in-out;
+    opacity: 0;
     box-shadow: 0 10px 25px rgba(255, 90, 40, 0.25);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
 }
 
-.about-image:hover {
-    transform: translateY(-6px) scale(1.02);
+/* Triggered when #about-me enters the screen (2.4s for a slow, smooth spin) */
+.about-image.animate-in {
+    animation: horizontalSpinZoom 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* 3 full horizontal 3D spins (1080deg) + zoom in past normal size, then zoom back out */
+@keyframes horizontalSpinZoom {
+    0% {
+        opacity: 0;
+        transform: perspective(1000px) scale(0.3) rotateY(0deg);
+    }
+
+    60% {
+        opacity: 1;
+        transform: perspective(1000px) scale(1.15) rotateY(720deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: perspective(1000px) scale(1) rotateY(1080deg);
+    }
+}
+
+/* Keeps your hover lift working after the intro animation finishes */
+.about-image.animate-in:hover {
+    transform: perspective(1000px) translateY(-6px) scale(1.02);
     box-shadow: 0 10px 25px rgba(255, 90, 40, 0.25);
 }
 
