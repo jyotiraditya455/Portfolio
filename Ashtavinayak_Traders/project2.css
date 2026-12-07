@@ -213,5 +213,93 @@ body {
     gap: 15px;
 }
 
+/* Mobile & Tablet Responsive Styles */
+@media (max-width: 768px) {
+    /* Stack sidebar on top of main content */
+    .container {
+        flex-direction: column;
+    }
+
+    /* Convert fixed sidebar into a full-width top header */
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar-header {
+        border-radius: 0;
+        padding: 15px;
+    }
+
+    /* Wrap navigation links horizontally */
+    .sidebar-menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px;
+        margin-top: 0;
+    }
+
+    .sidebar-menu li {
+        margin: 0;
+    }
+
+    .sidebar-menu a {
+        padding: 8px 12px;
+        font-size: 0.95em;
+    }
+
+    /* Disable the wide left-padding slide on mobile */
+    .sidebar-menu a:hover,
+    .log-out-container .log-out:hover {
+        padding-left: 12px;
+    }
+
+    /* Adjust logout button placement */
+    .log-out-container {
+        height: auto;
+        padding: 0 10px 15px 10px;
+        align-items: center;
+    }
+
+    /* Reset main content to take full screen width */
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Allow dashboard container to expand vertically */
+    .dashboard-container {
+        height: auto;
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    /* Make metric cards 1 or 2 columns depending on phone width */
+    .metrics-container {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    /* Stack action buttons vertically on small phones */
+    .options-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .button-home {
+        width: 100%;
+        margin-top: 5px;
+    }
+}
 
 
